@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://lovell5280.github.io/bx-chargen/sitemap.xml
